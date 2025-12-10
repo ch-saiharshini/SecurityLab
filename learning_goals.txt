@@ -1,0 +1,3 @@
+1. I want to improve my backend development skills and understand how servers work.
+2. I want to learn Git and GitHub properly so I can manage projects confidently.
+3. I want to build secure and efficient applications by following best development practices.
